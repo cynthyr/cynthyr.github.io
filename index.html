@@ -1,174 +1,322 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Cynthy Rhodia Magwaza — Relationship &amp; Mental Wellness Consultant, Speaker and Digital Creator helping people become whole through meaningful conversations, coaching and corporate engagements.">
-  <meta name="theme-color" content="#fdfbf7">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cynthy Rhodia Magwaza — Relationship & Mental Wellness Consultant, Speaker and Digital Creator helping people become whole through meaningful conversations, coaching and corporate engagements." />
+  <meta name="theme-color" content="#F6F0E9" />
   <title>Cynthy Rhodia | Relationship &amp; Mental Wellness Consultant</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root{--cream:#fdfbf7;--sand:#f3eee7;--gold:#b89556;--gold-dark:#96733d;--ink:#302c28;--muted:#716a62;--white:#fff}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.7}
-    a{color:inherit}
-    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-    .eyebrow{color:var(--gold-dark);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
-    header{padding:24px 0;border-bottom:1px solid #eae3d9;background:rgba(253,251,247,.96)}
-    nav{display:flex;justify-content:space-between;align-items:center;gap:24px}
-    .brand{font-family:'Playfair Display',serif;font-size:1.3rem;letter-spacing:.08em;text-decoration:none}
-    .navlinks{display:flex;gap:26px;flex-wrap:wrap}
-    .navlinks a{text-decoration:none;font-size:.82rem;color:var(--muted)}
-    .navlinks a:hover{color:var(--gold-dark)}
-    .hero{padding:78px 0 90px;text-align:center;background:linear-gradient(180deg,#f4eee6 0%,var(--cream) 100%)}
-    .hero-photo{display:block;width:min(310px,78vw);height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 28%;margin:0 auto 34px;border-radius:190px 190px 8px 8px;box-shadow:0 18px 44px rgba(48,44,40,.12)}
-    .hero h1{font:500 clamp(2.8rem,7vw,5.6rem)/1.08 'Playfair Display',serif;letter-spacing:.015em;margin:18px 0}
-    .hero .role{font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);max-width:760px;margin:0 auto 18px}
-    .hero .tagline{font:italic clamp(1.3rem,3vw,1.8rem) 'Playfair Display',serif;color:var(--muted);margin-bottom:22px}
-    .hero .intro{max-width:690px;margin:0 auto 32px;color:var(--muted);font-size:1.04rem}
-    .button{display:inline-block;background:var(--gold);color:white;text-decoration:none;padding:14px 25px;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:.2s}
-    .button:hover{background:var(--gold-dark);transform:translateY(-1px)}
-    .button.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold-dark);margin-left:10px}
-    section{padding:82px 0}
-    .section-head{text-align:center;max-width:720px;margin:0 auto 42px}
-    h2{font:500 clamp(2rem,4vw,3rem)/1.2 'Playfair Display',serif;margin:12px 0 16px}
-    .section-head p,.body-copy{color:var(--muted)}
-    .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:center}
-    .about-panel{background:var(--sand);padding:46px}
-    .about-panel .quote{font:italic 1.7rem/1.45 'Playfair Display',serif}
-    .about-copy p{margin:0 0 16px;color:var(--muted)}
-    .credentials{margin-top:22px;padding-top:18px;border-top:1px solid #e6ded2;color:var(--ink);font-size:.9rem}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .tile{background:white;border:1px solid #eee7dd;padding:30px 26px;min-height:190px}
-    .tile .number{font:1.5rem 'Playfair Display',serif;color:var(--gold)}
-    .tile h3{font:500 1.35rem 'Playfair Display',serif;margin:12px 0 8px}
-    .tile p{font-size:.92rem;color:var(--muted)}
-    .corporate{background:var(--sand)}
-    .corporate-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-    .corporate-inner p{color:var(--muted);margin:14px 0}
-    .topics{list-style:none;margin:22px 0}
-    .topics li{padding:9px 0;border-bottom:1px solid #e2d9cd;color:var(--muted)}
-    .topics li:before{content:'— ';color:var(--gold-dark)}
-    .platforms{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-    .platform{padding:36px;background:white;border:1px solid #eee7dd;text-align:center}
-    .platform h3{font:500 1.55rem 'Playfair Display',serif;margin:10px 0}
-    .platform p{color:var(--muted);font-size:.94rem}
-    .contact{background:#38332e;color:white;text-align:center}
-    .contact h2{color:white}
-    .contact p{color:#e2dbd2;max-width:650px;margin:0 auto 26px}
-    .contact .eyebrow{color:#d4b77f}
-    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.8rem}
-    @media(max-width:760px){.navlinks{gap:12px}.navlinks a{font-size:.75rem}.hero{padding:58px 0 68px}.hero-photo{width:min(270px,76vw)}.about-grid,.corporate-inner{grid-template-columns:1fr;gap:28px}.grid{grid-template-columns:1fr}.platforms{grid-template-columns:1fr}.about-panel{padding:30px}section{padding:64px 0}.button.secondary{margin:12px 0 0}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <nav aria-label="Main navigation">
-        <a class="brand" href="#home">CYNTHY RHODIA</a>
-        <div class="navlinks">
-          <a href="#about">About</a><a href="#services">Services</a><a href="#corporate">Corporate</a><a href="#platforms">Communities</a><a href="#contact">Contact</a>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Cynthy Rhodia home">
+        <span class="brand-mark">CR</span>
+        <span class="brand-name">Cynthy Rhodia</span>
+      </a>
+
+      <button class="menu-button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Work With Me</a>
+        <a href="#impact">Impact</a>
+        <a href="#media">Media</a>
+        <a href="#contact" class="nav-cta">Book Cynthy</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap">
-        <img class="hero-photo" src="cynthy_portrait_left_text_removed.png" alt="Portrait of Cynthy Rhodia">
-        <div class="eyebrow">Welcome to my space</div>
-        <h1>Cynthy Rhodia</h1>
-        <div class="role">Relationship &amp; Mental Wellness Consultant · Speaker · Digital Creator</div>
-        <p class="tagline">Helping you become whole.</p>
-        <p class="intro">Creating meaningful conversations and experiences that encourage personal growth, healthier relationships and wellbeing — in everyday life, in the home and in the workplace.</p>
-        <a class="button" href="https://forms.gle/Kzqk9VkCbpL6pY8A7" target="_blank" rel="noopener">Enquire / Book a Consultation</a>
-        <a class="button secondary" href="#corporate">Corporate &amp; Speaking</a>
-      </div>
-    </section>
+  <main id="main">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Relationship &amp; Mental Wellness Consultant · Speaker · Digital Creator</p>
+          <h1>Helping women become whole, wise and deeply rooted.</h1>
+          <p class="hero-text">
+            I’m Cynthy Rhodia Magwaza, a Relationship &amp; Mental Wellness Consultant, speaker and digital creator creating meaningful conversations around relationships, identity, personal growth and wellbeing.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Work With Me</a>
+            <a class="button button-secondary" href="#about">Discover My Story</a>
+          </div>
+          <div class="social-proof" aria-label="Areas of influence">
+            <span>Relationships</span>
+            <span>Marriage</span>
+            <span>Faith</span>
+            <span>Feminine Wellness</span>
+          </div>
+        </div>
 
-    <section id="about">
-      <div class="wrap about-grid">
-        <div class="about-panel">
-          <div class="eyebrow">The heart of the work</div>
-          <p class="quote">“Wholeness changes the way we see ourselves, relate to others and show up in the world.”</p>
-        </div>
-        <div class="about-copy">
-          <div class="eyebrow">About Cynthy</div>
-          <h2>Purposeful conversations. Meaningful change.</h2>
-          <p>Cynthy Rhodia is a Relationship &amp; Mental Wellness Consultant, speaker and digital creator passionate about helping individuals and couples build healthier relationships, strengthen self-awareness and pursue personal wholeness.</p>
-          <p>Her work brings together relationship education, practical coaching, faith-informed perspectives and engaging conversations that make personal development relevant to everyday life.</p>
-          <p>Through consulting, speaking, digital storytelling and community platforms, Cynthy creates spaces where people can reflect, learn and take intentional steps forward.</p>
-          <div class="credentials"><strong>Education &amp; training</strong><br>LLB Honours · Diploma in Biblical Studies &amp; Christian Leadership · Certificate in Marriage Counselling · NLP Practitioner</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="services">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">Work with Cynthy</div>
-          <h2>Consulting &amp; Coaching</h2>
-          <p>Support and guidance for individuals and couples navigating growth, relationships and important life transitions.</p>
-        </div>
-        <div class="grid">
-          <article class="tile"><div class="number">01</div><h3>Individual Consultations</h3><p>One-on-one conversations focused on self-awareness, personal growth, emotional wellbeing and intentional living.</p></article>
-          <article class="tile"><div class="number">02</div><h3>Couples Consulting</h3><p>Guided conversations that help couples strengthen communication, navigate conflict and build healthier relationship patterns.</p></article>
-          <article class="tile"><div class="number">03</div><h3>Premarital Counselling</h3><p>Structured preparation for couples who want to approach marriage with clarity, shared expectations and practical tools.</p></article>
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img class="hero-portrait" src="cynthy_portrait_left_text_removed.png" alt="Portrait of Cynthy Rhodia Magwaza">
+          </div>
+          <div class="hero-note">
+            <span class="scripture-label">My mission</span>
+            <p>To give women hope, practical wisdom and the confidence to live with grace, purpose and emotional wholeness.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="corporate" id="corporate">
-      <div class="wrap corporate-inner">
-        <div>
-          <div class="eyebrow">For organisations &amp; events</div>
-          <h2>Speaking &amp; Corporate Engagements</h2>
-          <p>Bring thoughtful, engaging and practical conversations to your organisation, conference, team event or community gathering.</p>
-          <p>Cynthy speaks on themes that connect personal wellbeing with the way people communicate, collaborate and build relationships at work and beyond.</p>
-          <ul class="topics">
-            <li>Relationship intelligence &amp; communication</li>
-            <li>Personal development, identity &amp; self-awareness</li>
-            <li>Mental wellness &amp; intentional living</li>
-            <li>Workplace relationships, connection &amp; team wellbeing</li>
-            <li>Women’s development, confidence &amp; wholeness</li>
-          </ul>
-          <a class="button" href="mailto:cynthyrhodia@gmail.com?subject=Corporate%20Speaking%20Enquiry">Enquire about an engagement</a>
+    <section class="quote-strip">
+      <div class="container">
+        <p>“Wholeness is not perfection. It is knowing who you are, whose you are, and how to return to yourself.”</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Meet Cynthy</p>
+          <h2>Wisdom for real life, shared with warmth and conviction.</h2>
         </div>
-        <div class="about-panel">
-          <div class="eyebrow">Let's create impact</div>
-          <p class="quote">A meaningful event does more than fill a programme. It leaves people with something to think about, talk about and put into practice.</p>
+        <div class="about-copy reveal">
+          <p class="lead">
+            My work sits at the intersection of faith, emotional wellness, relationships and personal development.
+          </p>
+          <p>
+            Through coaching, mentorship, speaking and digital content, I help young women, wives and women in their middle years navigate identity, communication, healing, marriage, work and personal growth.
+          </p>
+          <p>
+            My approach is Christian-centered, practical and compassionate. I believe transformation becomes sustainable when women are given both spiritual grounding and tools they can apply in everyday life.
+          </p>
+          <div class="credentials">
+            <article>
+              <strong>Coach & Mentor</strong>
+              <span>Relationship, marriage, identity and wellness support</span>
+            </article>
+            <article>
+              <strong>Speaker</strong>
+              <span>Faith, womanhood, relationships and personal growth</span>
+            </article>
+            <article>
+              <strong>Creator</strong>
+              <span>Wholesome, thoughtful content for a mature audience</span>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="platforms">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">Community &amp; growth</div>
-          <h2>Spaces for becoming</h2>
-          <p>Purpose-led communities designed to encourage growth, connection and intentional relationships.</p>
+    <section class="section soft-section" id="services">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Work With Me</p>
+          <h2>Meaningful experiences designed to create lasting change.</h2>
+          <p>For individuals, couples, communities, brands and organizations.</p>
         </div>
-        <div class="platforms">
-          <article class="platform"><div class="eyebrow">For single women</div><h3>Whole &amp; Waiting</h3><p>A community supporting women in their season of waiting to cultivate wholeness, self-awareness and a purposeful life.</p></article>
-          <article class="platform"><div class="eyebrow">For married women</div><h3>Whole, Wise &amp; Happy Wives</h3><p>A community encouraging wives to grow in wisdom, nurture healthy relationships and approach marriage with intention.</p></article>
+
+        <div class="card-grid">
+          <article class="service-card reveal">
+            <span class="card-number">01</span>
+            <h3>Private Coaching</h3>
+            <p>Personalized support for women navigating identity, relationships, emotional regulation, confidence, life transitions and personal growth.</p>
+            <a href="#contact">Enquire about coaching <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="card-number">02</span>
+            <h3>Couples & Premarital Guidance</h3>
+            <p>Structured conversations that help couples strengthen communication, expectations, conflict resolution, intimacy, vision and healthy partnership.</p>
+            <a href="#contact">Enquire for a couple <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="card-number">03</span>
+            <h3>Speaking & Facilitation</h3>
+            <p>Faith-centered and practical talks, workshops and team sessions for conferences, churches, women’s gatherings and organizations.</p>
+            <a href="#contact">Invite Cynthy <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="card-number">04</span>
+            <h3>Brand Partnerships</h3>
+            <p>Authentic lifestyle, wellness, beauty, home and relationship-focused campaigns created for a loyal, values-conscious audience.</p>
+            <a href="#contact">Request media information <span>→</span></a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <div class="eyebrow">Start a conversation</div>
-        <h2>Let's work together.</h2>
-        <p>For general enquiries, collaborations and media opportunities, email <a href="mailto:cynthyrhodia@gmail.com">cynthyrhodia@gmail.com</a>. To book a consultation, use the booking link above.</p>
-        <a class="button" href="mailto:cynthyrhodia@gmail.com?subject=General%20Enquiry">Email for Enquiries</a>
+    <section class="section programs-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Signature Communities</p>
+          <h2>Safe spaces for growth, wisdom and genuine connection.</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card reveal">
+            <div>
+              <p class="program-type">For single and engaged women</p>
+              <h3>Whole & Waiting</h3>
+              <p>A growth community centered on identity, values, boundaries, self-love, emotional maturity, dating wisdom and spiritual alignment.</p>
+            </div>
+            <a href="#contact" class="text-link">Join the interest list →</a>
+          </article>
+
+          <article class="program-card featured reveal">
+            <div>
+              <p class="program-type">For wives</p>
+              <h3>Wise & Happy Wives</h3>
+              <p>A faith-centered community helping wives cultivate wisdom, emotional maturity, respect, kindness, confidence and healthy influence at home.</p>
+            </div>
+            <a href="#contact" class="text-link">Join the community →</a>
+          </article>
+
+          <article class="program-card reveal">
+            <div>
+              <p class="program-type">Private transformation</p>
+              <h3>Becoming Her</h3>
+              <p>A guided coaching experience for women ready to grow spiritually, emotionally, relationally and personally.</p>
+            </div>
+            <a href="#contact" class="text-link">Apply for coaching →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section impact-section" id="impact">
+      <div class="container impact-grid">
+        <div class="impact-copy reveal">
+          <p class="eyebrow">The Impact</p>
+          <h2>Content that does more than inspire. It helps people move forward.</h2>
+          <p>
+            Cynthy’s audience returns for honest conversations, practical guidance, encouragement and a grounded Christian perspective.
+          </p>
+          <div class="stats-grid">
+            <div><strong>150+</strong><span>Women reached through Whole & Waiting</span></div>
+            <div><strong>200+</strong><span>People reached through events</span></div>
+            <div><strong>Since 2020</strong><span>Providing structured coaching support</span></div>
+            <div><strong>Multi-platform</strong><span>Instagram, TikTok, Facebook and video</span></div>
+          </div>
+        </div>
+
+        <div class="testimonial-stack reveal">
+          <article class="testimonial">
+            <p>“You have no idea how you have helped me. I am now a calm person. I used to be very reactive, but not anymore.”</p>
+            <span>— Community member</span>
+          </article>
+          <article class="testimonial offset">
+            <p>“The discussions and activities are helpful, practical and relevant to real life.”</p>
+            <span>— Mentorship participant</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="media">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Content & Media</p>
+          <h2>Wholesome storytelling with purpose.</h2>
+          <p>Selected themes from Cynthy’s digital platform and public work.</p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card reveal">
+            <div class="media-image media-one"><span>Relationships</span></div>
+            <h3>Healthy Love & Communication</h3>
+            <p>Practical conversations about connection, boundaries, emotional maturity and conflict.</p>
+          </article>
+          <article class="media-card reveal">
+            <div class="media-image media-two"><span>Womanhood</span></div>
+            <h3>Feminine Wellness</h3>
+            <p>Confidence, self-care, identity, softness, personal development and everyday wellbeing.</p>
+          </article>
+          <article class="media-card reveal">
+            <div class="media-image media-three"><span>Faith</span></div>
+            <h3>Biblical Wisdom</h3>
+            <p>Christian-centered encouragement for purpose, marriage, healing and becoming whole.</p>
+          </article>
+        </div>
+
+        <div class="media-cta reveal">
+          <p>Available for selected interviews, speaking engagements, content campaigns and aligned partnerships.</p>
+          <a class="button button-primary" href="#contact">Collaborate With Cynthy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Let’s Connect</p>
+          <h2>Ready to create something meaningful together?</h2>
+          <p>
+            Enquire about private coaching, couple sessions, speaking engagements, workshops, interviews or brand collaborations.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:cynthyrhodia@gmail.com">cynthyrhodia@gmail.com</a>
+            <a href="https://www.instagram.com/cynthyrhodia/" target="_blank" rel="noopener">@cynthyrhodia on Instagram</a>
+            <span>Windhoek, Namibia · Available online</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" action="https://formsubmit.co/cynthyrhodia@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New website enquiry for Cynthy Rhodia">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <label>
+            Your name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Email address
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>
+            I am enquiring about
+            <select name="enquiry_type" required>
+              <option value="">Please select</option>
+              <option>Private coaching</option>
+              <option>Couples or premarital guidance</option>
+              <option>Speaking or facilitation</option>
+              <option>Brand collaboration</option>
+              <option>Media or interview</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            Tell me a little more
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-primary form-button" type="submit">Send Enquiry</button>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer><div class="wrap">© 2026 Cynthy Rhodia. All rights reserved. <br>Helping you become whole.</div></footer>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">CR</span>
+          <span class="brand-name">Cynthy Rhodia</span>
+        </a>
+        <p>Relationships · Faith · Feminine Wellness</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Work With Me</a>
+        <a href="#media">Media</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Cynthy Rhodia Magwaza. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
